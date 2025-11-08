@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+    
+    <!-- Google Fonts: Poppins (Open Source) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons (Open Source CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Link to External CSS -->
+    <link rel="stylesheet" href="project.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <!-- Open Source Image from Unsplash -->
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Company Logo">
+            <h1>Job Application Form</h1>
+            <p>Join our innovative team and make a difference</p>
+        </div>
+
+        <div class="form-container">
+            <form id="jobForm">
+                <div class="form-grid">
+                    <!-- Full Name -->
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" name="fullName" required placeholder="Enter your full name">
+                    </div>
+
+                    <!-- Short Name -->
+                    <div class="form-group">
+                        <label for="shortName">Short Name / Nickname</label>
+                        <input type="text" id="shortName" name="shortName" placeholder="e.g., Alex">
+                    </div>
+
+                    <!-- Gmail Account -->
+                    <div class="form-group">
+                        <label for="gmail">Gmail Account</label>
+                        <input type="email" id="gmail" name="gmail" required placeholder="yourname@gmail.com" pattern=".*@gmail\.com$">
+                    </div>
+
+                    <!-- Contact Information -->
+                    <div class="form-group">
+                        <label for="contact">Contact Number</label>
+                        <input type="tel" id="contact" name="contact" required placeholder="+1 (555) 000-0000">
+                    </div>
+
+                    <!-- Age -->
+                    <div class="form-group">
+                        <label for="age">Age</label>
+                        <input type="number" id="age" name="age" required min="18" max="100" placeholder="25">
+                    </div>
+
+                    <!-- Educational Level -->
+                    <div class="form-group">
+                        <label for="education">Educational Level</label>
+                        <select id="education" name="education" required>
+                            <option value="">Select your education</option>
+                            <option value="high-school">High School</option>
+                            <option value="associate">Associate Degree</option>
+                            <option value="bachelor">Bachelor's Degree</option>
+                            <option value="master">Master's Degree</option>
+                            <option value="phd">Ph.D.</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <!-- Experience (Optional) -->
+                    <div class="form-group full-width">
+                        <label for="experience">Experience <span class="optional">(Optional)</span></label>
+                        <textarea id="experience" name="experience" placeholder="Briefly describe your relevant work experience, skills, or projects..."></textarea>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Submit Application
+                </button>
+            </form>
+
+            <div id="successMessage" class="success-message">
+                Thank you! Your application has been submitted successfully.
+            </div>
+        </div>
+    </div>
+
+    <!-- Link to External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
